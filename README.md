@@ -1,164 +1,116 @@
+<!-- ═══════════════════════════════  HEADER  ═══════════════════════════════ -->
 <div align="center">
-  <img src="assets/background-pattern.svg" width="100%" alt="" />
-</div>
-
-<br/>
-
-<div align="center">
-  <sub>&nbsp;REACT&nbsp;·&nbsp;TYPESCRIPT&nbsp;·&nbsp;DESIGN&nbsp;SYSTEMS&nbsp;</sub>
-  <h1><code>IliaEs19</code></h1>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:38bdf8&height=260&section=header&text=Ilia%20Esfandyarpour&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Developer%20%E2%80%A2%20React%20%C2%B7%20TypeScript%20%C2%B7%20Design%20Systems&descAlignY=56&descSize=18" width="100%" alt="Ilia Esfandyarpour — Software Developer" />
 </div>
 
 <div align="center">
-  <img src="assets/divider.svg" width="100%" alt="" />
+  <a href="https://github.com/IliaEs19">
+    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=3B82F6&center=true&vCenter=true&width=640&lines=Hi+there%2C+I%27m+Ilia+%F0%9F%91%8B;React+%26+Next.js+Developer;TypeScript+first+%E2%80%94+Python+%26+Java+too;Computer+Engineering+%40+Sharif+University;Crafting+clean+design+systems" alt="Typing intro" />
+  </a>
 </div>
 
-<br/>
+<p align="center">
+  <a href="https://ilia-es.ir"><img src="https://img.shields.io/badge/ilia--es.ir-0F172A?style=for-the-badge&logo=safari&logoColor=38BDF8" alt="Website" /></a>
+  <a href="https://t.me/Ilia_Es1"><img src="https://img.shields.io/badge/Telegram-0F172A?style=for-the-badge&logo=telegram&logoColor=38BDF8" alt="Telegram" /></a>
+  <a href="mailto:ilia.esfandyarpour@gmail.com"><img src="https://img.shields.io/badge/Gmail-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" /></a>
+  <a href="https://github.com/IliaEs19?tab=followers"><img src="https://img.shields.io/github/followers/IliaEs19?style=for-the-badge&logo=github&logoColor=38BDF8&label=Followers&labelColor=0F172A&color=1D4ED8" alt="GitHub followers" /></a>
+  <img src="https://komarev.com/ghpvc/?username=IliaEs19&label=Profile%20Views&color=1D4ED8&style=for-the-badge" alt="Profile views" />
+</p>
 
-<h3 align="center">Tech Visualization</h3>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:38bdf8,50:1d4ed8,100:0f172a&height=4&width=100%25" width="100%" alt="" />
 
-<div align="center">
-  <img src="assets/tech-orbit.svg" width="460" alt="technology orbit visualization" />
-  <br/><br/>
-  <a href="#"><img src="https://img.shields.io/badge/-React-2563EB?style=flat-square&logo=react&logoColor=white" alt="React" /></a>
-  <a href="#"><img src="https://img.shields.io/badge/-Next.js-2563EB?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" /></a>
-  <a href="#"><img src="https://img.shields.io/badge/-TypeScript-2563EB?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /></a>
-  <a href="#"><img src="https://img.shields.io/badge/-Tailwind_CSS-2563EB?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" /></a>
-  <br/>
-  <a href="#"><img src="https://img.shields.io/badge/-Node.js-2563EB?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" /></a>
-  <a href="#"><img src="https://img.shields.io/badge/-PostgreSQL-2563EB?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /></a>
-  <a href="#"><img src="https://img.shields.io/badge/-Git-2563EB?style=flat-square&logo=git&logoColor=white" alt="Git" /></a>
-  <a href="#"><img src="https://img.shields.io/badge/-Vite-2563EB?style=flat-square&logo=vite&logoColor=white" alt="Vite" /></a>
-</div>
+<!-- ═══════════════════════════════  ABOUT  ═══════════════════════════════ -->
+<h3 align="center">👨‍💻 About Me</h3>
 
-<br/>
+<p align="center">
+  <img src="./assets/about-terminal.svg" width="100%" alt="Terminal — whoami: Ilia Esfandyarpour, software developer from Tehran. Computer Engineering at Sharif University of Technology. Builds web apps, design systems, games and desktop apps." />
+</p>
 
-<div align="center">
-  <img src="assets/divider.svg" width="100%" alt="" />
-</div>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,50:1d4ed8,100:38bdf8&height=4&width=100%25" width="100%" alt="" />
 
-<br/>
+<!-- ═══════════════════════════════  TECH STACK  ═══════════════════════════════ -->
+<h3 align="center">🛠️ Tech Stack</h3>
+<p align="center"><sub>languages are listed in the same order as my GitHub language stats</sub></p>
 
-<h3 align="center">Development Dashboard</h3>
-
-<div align="center">
-  <img src="assets/animated-grid.svg" width="100%" alt="" />
-</div>
-
-<br/>
-
-<table align="center" width="100%">
-  <tr>
-    <td width="50%" align="center">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=IliaEs19&show_icons=true&count_private=true&title_color=60a5fa&icon_color=60a5fa&text_color=94a3b8&bg_color=10151f&border_color=1f2937&border_radius=16&hide_border=false" />
-        <img src="https://github-readme-stats.vercel.app/api?username=IliaEs19&show_icons=true&count_private=true&title_color=2563eb&icon_color=2563eb&text_color=475569&bg_color=ffffff&border_color=e2e8f0&border_radius=16&hide_border=false" width="100%" alt="GitHub stats" />
-      </picture>
-    </td>
-    <td width="50%" align="center">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=IliaEs19&background=10151f&border=1f2937&ring=60a5fa&fire=60a5fa&currStreakLabel=60a5fa&sideLabels=94a3b8&dates=7c8aa5&currStreakNum=e2e8f0&sideNums=e2e8f0&border_radius=16" />
-        <img src="https://github-readme-streak-stats.herokuapp.com/?user=IliaEs19&background=ffffff&border=e2e8f0&ring=2563eb&fire=2563eb&currStreakLabel=2563eb&sideLabels=475569&dates=94a3b8&currStreakNum=0f172a&sideNums=0f172a&border_radius=16" width="100%" alt="GitHub streak" />
-      </picture>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-<table align="center" width="100%">
-  <tr>
-    <td width="58%" valign="middle" align="center">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=IliaEs19&layout=compact&langs_count=8&title_color=60a5fa&text_color=94a3b8&bg_color=10151f&border_color=1f2937&border_radius=16&hide_border=false" />
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=IliaEs19&layout=compact&langs_count=8&title_color=2563eb&text_color=475569&bg_color=ffffff&border_color=e2e8f0&border_radius=16&hide_border=false" width="100%" alt="Top languages" />
-      </picture>
-    </td>
-    <td width="42%" valign="middle" align="center">
-      <img src="assets/coding.svg" width="100%" alt="abstract code editor illustration" />
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-<div align="center">
+<p align="center"><b>Languages</b></p>
+<p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=IliaEs19&bg_color=10151f&color=60a5fa&line=60a5fa&point=60a5fa&area_color=60a5fa&area=true&hide_border=false&border_color=1f2937&border_radius=16&custom_title=Contribution%20Activity" />
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=IliaEs19&bg_color=ffffff&color=2563eb&line=2563eb&point=2563eb&area_color=2563eb&area=true&hide_border=false&border_color=e2e8f0&border_radius=16&custom_title=Contribution%20Activity" width="100%" alt="Contribution activity graph" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,py,java,postgres,css,js,powershell,bash&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=ts,py,java,postgres,css,js,powershell,bash&theme=light" alt="TypeScript, Python, Java, PL/pgSQL, CSS, JavaScript, PowerShell, Shell" />
   </picture>
-</div>
+  <br/>
+  <sub>TypeScript · Python · Java · PL/pgSQL · CSS · JavaScript · PowerShell · Shell</sub>
+</p>
+
+<p align="center"><b>Frameworks &amp; Tools</b></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs,vite,git,github,githubactions&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs,vite,git,github,githubactions&theme=light" alt="React, Next.js, Tailwind CSS, Node.js, Vite, Git, GitHub, GitHub Actions" />
+  </picture>
+  <br/>
+  <sub>React · Next.js · Tailwind CSS · Node.js · Vite · Git · GitHub · GitHub Actions</sub>
+</p>
 
 <br/>
 
-<div align="center">
-  <img src="assets/divider.svg" width="100%" alt="" />
-</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/lang-orbit-dark.svg" />
+    <img src="./assets/lang-orbit-light.svg" width="100%" alt="Language universe — TypeScript at the core, then Python, then Java and PL/pgSQL, then CSS, JavaScript, PowerShell and Shell" />
+  </picture>
+</p>
 
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:38bdf8,50:1d4ed8,100:0f172a&height=4&width=100%25" width="100%" alt="" />
 
-<h3 align="center">Contribution Snake</h3>
+<!-- ═══════════════════════════════  GITHUB ANALYTICS  ═══════════════════════════════ -->
+<h3 align="center">📊 GitHub Analytics</h3>
 
-<div align="center">
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg" />
+    <img src="./profile/stats-light.svg" height="180" alt="GitHub stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/top-langs-dark.svg" />
+    <img src="./profile/top-langs-light.svg" height="180" alt="Most used languages" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=IliaEs19&background=0f172a&border=1d4ed8&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8&sideLabels=94a3b8&dates=7c8aa5&currStreakNum=e2e8f0&sideNums=e2e8f0&stroke=1e293b&border_radius=20" />
+    <img src="https://streak-stats.demolab.com/?user=IliaEs19&background=ffffff&border=bfdbfe&ring=1d4ed8&fire=1d4ed8&currStreakLabel=1d4ed8&sideLabels=475569&dates=94a3b8&currStreakNum=0f172a&sideNums=0f172a&stroke=dbeafe&border_radius=20" height="180" alt="GitHub streak" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=IliaEs19&bg_color=0f172a&color=38bdf8&line=38bdf8&point=e2e8f0&area_color=38bdf8&area=true&hide_border=false&border_color=1d4ed8&radius=16&custom_title=Contribution%20Activity" />
+    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=IliaEs19&bg_color=ffffff&color=1d4ed8&line=1d4ed8&point=0f172a&area_color=1d4ed8&area=true&hide_border=false&border_color=bfdbfe&radius=16&custom_title=Contribution%20Activity" width="100%" alt="Contribution activity graph" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy.vercel.app/?username=IliaEs19&theme=algolia&no-frame=true&no-bg=true&column=7&margin-w=10&margin-h=10" />
+    <img src="https://github-profile-trophy.vercel.app/?username=IliaEs19&theme=flat&no-frame=true&column=7&margin-w=10&margin-h=10" width="100%" alt="GitHub trophies" />
+  </picture>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,50:1d4ed8,100:38bdf8&height=4&width=100%25" width="100%" alt="" />
+
+<!-- ═══════════════════════════════  SNAKE  ═══════════════════════════════ -->
+<h3 align="center">🐍 Contribution Snake</h3>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IliaEs19/IliaEs19/output/github-contribution-grid-snake-dark.svg" />
     <img src="https://raw.githubusercontent.com/IliaEs19/IliaEs19/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution snake animation" />
   </picture>
-</div>
+</p>
 
-<br/>
-
+<!-- ═══════════════════════════════  FOOTER  ═══════════════════════════════ -->
 <div align="center">
-  <img src="assets/divider.svg" width="100%" alt="" />
-</div>
-
-<br/>
-
-<h3 align="center">Trophies</h3>
-
-<table align="center" width="100%">
-  <tr>
-    <td width="30%" valign="middle" align="center">
-      <img src="assets/minimal-shapes.svg" width="100%" alt="minimal geometric composition" />
-    </td>
-    <td width="70%" valign="middle" align="center">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy.vercel.app/?username=IliaEs19&theme=onedark&no-frame=true&margin-w=12&margin-h=12&column=4&row=2" />
-        <img src="https://github-profile-trophy.vercel.app/?username=IliaEs19&theme=flat&no-frame=true&margin-w=12&margin-h=12&column=4&row=2" width="100%" alt="GitHub trophies" />
-      </picture>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-<div align="center">
-  <img src="assets/wave.svg" width="100%" alt="" />
-</div>
-
-<h3 align="center">Connect</h3>
-
-<div align="center">
-  <a href="https://ilia-es.ir"><img src="https://img.shields.io/badge/-Website-2563EB?style=flat-square&logo=safari&logoColor=white" alt="Website" /></a>
-  <a href="https://t.me/Ilia_Es1"><img src="https://img.shields.io/badge/-Telegram-2563EB?style=flat-square&logo=telegram&logoColor=white" alt="Telegram" /></a>
-  <a href="mailto:ilia.esfandyarpour@gmail.com"><img src="https://img.shields.io/badge/-Email-2563EB?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <br/><br/>
-  <img src="https://komarev.com/ghpvc/?username=IliaEs19&label=Profile%20Views&color=2563eb&style=flat-square" alt="Profile views" />
-</div>
-
-<br/>
-
-<div align="center">
-  <sub>DESIGN TOKENS</sub>
-  <br/><br/>
-  <img src="https://img.shields.io/badge/Accent-2563EB?style=flat-square&color=2563EB" alt="Accent" />
-  <img src="https://img.shields.io/badge/Card-F8FAFC?style=flat-square&color=F8FAFC&labelColor=64748B" alt="Card" />
-  <img src="https://img.shields.io/badge/Border-E2E8F0?style=flat-square&color=E2E8F0&labelColor=64748B" alt="Border" />
-  <img src="https://img.shields.io/badge/Slate-64748B?style=flat-square&color=64748B" alt="Slate" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="assets/footer.svg" width="100%" alt="" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38bdf8,50:1d4ed8,100:0f172a&height=150&section=footer&text=Thanks%20for%20stopping%20by!&fontSize=24&fontColor=ffffff&fontAlignY=74&animation=twinkling" width="100%" alt="Thanks for stopping by!" />
 </div>
